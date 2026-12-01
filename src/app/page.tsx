@@ -4,7 +4,6 @@ import Link from 'next/link';
 import {
   ArrowRight,
   Star,
-  Sparkles,
   ChefHat,
   Truck,
   ShoppingBag,
@@ -66,11 +65,6 @@ export default async function HomePage() {
       <section className="relative overflow-hidden bg-[#2C1814] text-[#FFF8F0]">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-20 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-6 space-y-6 z-10">
-            <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#C68642]/20 border border-[#C68642]/40 text-[#F3C892] text-xs font-semibold tracking-wide uppercase">
-              <Sparkles className="w-3.5 h-3.5" />
-              Baked Fresh to Order in West Tambaram - 600063
-            </span>
-
             <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.1] text-white">
               Fudgy, Crinkle-Top{' '}
               <span className="text-[#C68642]">Artisan Brownies</span>
