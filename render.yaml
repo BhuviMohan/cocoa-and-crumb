@@ -1,0 +1,40 @@
+services:
+  - type: web
+    name: cocoa-and-crumb
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm run start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NEXT_PUBLIC_BRAND_NAME
+        value: Cocoa & Crumb
+      - key: NEXT_PUBLIC_WHATSAPP_NUMBER
+        value: "919384227162"
+      - key: NEXT_PUBLIC_INSTAGRAM_HANDLE
+        value: _cocoa.crumb_
+      - key: OWNER_NOTIFICATION_EMAIL
+        value: sinthumohan451@gmail.com
+      - key: NEXT_PUBLIC_SITE_URL
+        sync: false
+      - key: NEXT_PUBLIC_SUPABASE_URL
+        sync: false
+      - key: NEXT_PUBLIC_SUPABASE_ANON_KEY
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: NEXT_PUBLIC_RAZORPAY_KEY_ID
+        sync: false
+      - key: RAZORPAY_KEY_SECRET
+        sync: false
+      - key: RAZORPAY_WEBHOOK_SECRET
+        sync: false
+      - key: RESEND_API_KEY
+        sync: false
+      - key: RESEND_FROM_EMAIL
+        sync: false
+      - key: DEMO_ADMIN_EMAIL
+        value: admin@cocoaandcrumb.in
+      - key: DEMO_ADMIN_PASSWORD
+        value: brownielove
