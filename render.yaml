@@ -3,11 +3,9 @@ services:
     name: cocoa-and-crumb
     runtime: node
     plan: free
-    buildCommand: npm install --legacy-peer-deps && npm run build
+    buildCommand: npm install --include=dev --legacy-peer-deps && npm run build
     startCommand: npm run start
     envVars:
-      - key: NODE_ENV
-        value: production
       - key: NEXT_PUBLIC_BRAND_NAME
         value: Cocoa & Crumb
       - key: NEXT_PUBLIC_WHATSAPP_NUMBER
